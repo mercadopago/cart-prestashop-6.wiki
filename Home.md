@@ -1,6 +1,6 @@
 [[https://http2.mlstatic.com/ui/navigation/5.3.7/mercadopago/logo__large.png|Mercado Pago]]
 
-# Mercado Pago plugin for Prestashop 1.7.x
+# Mercado Pago plugin for Prestashop 1.6.x
 
 With the official module of Mercado Pago you will have an integration, hundreds of solutions and thousands of sales. Maximize your conversions and make your customers return to your store by increasing their confidence in the shopping experience.
 
